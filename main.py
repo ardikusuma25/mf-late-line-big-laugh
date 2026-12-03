@@ -1,1 +1,1 @@
-print("Sorry I'm late — my alarm and I are in couples therapy, and today it won the argument.")
+print("I'm late because my alarm snooze button and I are in a situationship, and this morning it ghosted me.")
